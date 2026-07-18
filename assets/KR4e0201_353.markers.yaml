@@ -711,6 +711,7 @@ markers:
       ', id: KR4e0201_krp_353-bkkkrnewl149}
   - {type: line-break, offset: 2536, content: '', id: KR4e0201_WYG_353-9a06}
   - {type: punctuation, offset: 2541, content: (, id: KR4e0201_krp_353-bkkpn1}
+  - {type: voice, offset: 2541, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 2542, content: /, id: KR4e0201_krp_353-bkkpn2}
   - {type: punctuation, offset: 2542, content: ), id: KR4e0201_krp_353-bkkpn3}
   - {type: indent, offset: 2542, content: 　, id: KR4e0201_krp_353-bkkind12}
@@ -1082,6 +1083,7 @@ markers:
       ', id: KR4e0201_krp_353-bkkkrnewl231}
   - {type: line-break, offset: 4011, content: '', id: KR4e0201_WYG_353-13b07}
   - {type: punctuation, offset: 4025, content: (, id: KR4e0201_krp_353-bkkpn4}
+  - {type: voice, offset: 4025, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 4026, content: /, id: KR4e0201_krp_353-bkkpn5}
   - {type: punctuation, offset: 4026, content: ), id: KR4e0201_krp_353-bkkpn6}
   - {type: indent, offset: 4026, content: 　, id: KR4e0201_krp_353-bkkind15}
@@ -1151,6 +1153,7 @@ markers:
   - {type: line-break, offset: 4230, content: '', id: KR4e0201_WYG_353-14b03}
   - {type: substitution, offset: 4233, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
   - {type: punctuation, offset: 4234, content: (, id: KR4e0201_krp_353-bkkpn7}
+  - {type: voice, offset: 4234, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 4235, content: /, id: KR4e0201_krp_353-bkkpn8}
   - {type: punctuation, offset: 4235, content: ), id: KR4e0201_krp_353-bkkpn9}
   - {type: indent, offset: 4235, content: 　, id: KR4e0201_krp_353-bkkind17}
@@ -2342,4 +2345,4 @@ markers:
 
       ', id: KR4e0201_krp_353-bkkkrnewl503}
   back: []
-hash: sha256:c0fc382cbfe12f3a1e803c0b5481169b8c99ce5a0af74ea06afb2e8bba479aa5
+hash: sha256:0ab9463eb44ee5ccb9e3825af0d6bdc664347732dc28777a91792d378909dd36

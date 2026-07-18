@@ -734,6 +734,7 @@ markers:
   - {type: indent, offset: 2692, content: 　　, id: KR4e0201_krp_102-bkkind9}
   - {type: substitution, offset: 2694, original: 賛, replacement: 贊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17775}}
   - {type: punctuation, offset: 2695, content: (, id: KR4e0201_krp_102-bkkpn1}
+  - {type: voice, offset: 2695, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 2697, content: /, id: KR4e0201_krp_102-bkkpn2}
   - {type: punctuation, offset: 2697, content: ), id: KR4e0201_krp_102-bkkpn3}
   - {type: 'kr:newline', offset: 2697, content: '
@@ -837,6 +838,7 @@ markers:
   - {type: indent, offset: 3072, content: 　　, id: KR4e0201_krp_102-bkkind10}
   - {type: substitution, offset: 3074, original: 賛, replacement: 贊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17775}}
   - {type: punctuation, offset: 3075, content: (, id: KR4e0201_krp_102-bkkpn4}
+  - {type: voice, offset: 3075, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 3077, content: /, id: KR4e0201_krp_102-bkkpn5}
   - {type: punctuation, offset: 3077, content: ), id: KR4e0201_krp_102-bkkpn6}
   - {type: 'kr:newline', offset: 3077, content: '
@@ -1165,6 +1167,7 @@ markers:
       ', id: KR4e0201_krp_102-bkkkrnewl245}
   - {type: line-break, offset: 4132, content: '', id: KR4e0201_WYG_102-14b03}
   - {type: punctuation, offset: 4138, content: (, id: KR4e0201_krp_102-bkkpn7}
+  - {type: voice, offset: 4138, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 4139, content: /, id: KR4e0201_krp_102-bkkpn8}
   - {type: punctuation, offset: 4139, content: ), id: KR4e0201_krp_102-bkkpn9}
   - {type: substitution, offset: 4139, original: 斮, replacement: 斫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-18070}}
@@ -1298,6 +1301,7 @@ markers:
   - {type: line-break, offset: 4562, content: '', id: KR4e0201_WYG_102-16a03}
   - {type: indent, offset: 4562, content: 　　, id: KR4e0201_krp_102-bkkind21}
   - {type: punctuation, offset: 4568, content: (, id: KR4e0201_krp_102-bkkpn10}
+  - {type: voice, offset: 4568, length: 2, name: note, id: n4}
   - {type: substitution, offset: 4569, original: 叙, replacement: 敘, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16962}}
   - {type: punctuation, offset: 4570, content: /, id: KR4e0201_krp_102-bkkpn11}
   - {type: punctuation, offset: 4570, content: ), id: KR4e0201_krp_102-bkkpn12}
@@ -1439,6 +1443,7 @@ markers:
   - {type: line-break, offset: 5044, content: '', id: KR4e0201_WYG_102-17b04}
   - {type: indent, offset: 5044, content: 　　, id: KR4e0201_krp_102-bkkind22}
   - {type: punctuation, offset: 5054, content: (, id: KR4e0201_krp_102-bkkpn13}
+  - {type: voice, offset: 5054, length: 2, name: note, id: n5}
   - {type: punctuation, offset: 5056, content: /, id: KR4e0201_krp_102-bkkpn14}
   - {type: punctuation, offset: 5056, content: ), id: KR4e0201_krp_102-bkkpn15}
   - {type: 'kr:newline', offset: 5056, content: '
@@ -1534,6 +1539,7 @@ markers:
   - {type: line-break, offset: 5405, content: '', id: KR4e0201_WYG_102-18b06}
   - {type: indent, offset: 5405, content: 　　, id: KR4e0201_krp_102-bkkind23}
   - {type: punctuation, offset: 5410, content: (, id: KR4e0201_krp_102-bkkpn16}
+  - {type: voice, offset: 5410, length: 2, name: note, id: n6}
   - {type: punctuation, offset: 5412, content: /, id: KR4e0201_krp_102-bkkpn17}
   - {type: punctuation, offset: 5412, content: ), id: KR4e0201_krp_102-bkkpn18}
   - {type: 'kr:newline', offset: 5412, content: '
@@ -2139,4 +2145,4 @@ markers:
 
       ', id: KR4e0201_krp_102-bkkkrnewl449}
   back: []
-hash: sha256:d484dacbfd920807c38e9822e0534b3e819ee9c1ffcc31c2f802dfca93713d04
+hash: sha256:be7fea6765cb1fdc4da560f467fc3c843f59702d66263e8bece049b08bfa430f

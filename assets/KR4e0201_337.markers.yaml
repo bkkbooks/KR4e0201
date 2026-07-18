@@ -763,6 +763,7 @@ markers:
       ', id: KR4e0201_krp_337-bkkkrnewl168}
   - {type: line-break, offset: 3022, content: '', id: KR4e0201_WYG_337-10a07}
   - {type: punctuation, offset: 3023, content: (, id: KR4e0201_krp_337-bkkpn1}
+  - {type: voice, offset: 3023, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 3024, content: /, id: KR4e0201_krp_337-bkkpn2}
   - {type: punctuation, offset: 3024, content: ), id: KR4e0201_krp_337-bkkpn3}
   - {type: indent, offset: 3024, content: 　, id: KR4e0201_krp_337-bkkind7}
@@ -1949,6 +1950,7 @@ markers:
       ', id: KR4e0201_krp_337-bkkkrnewl434}
   - {type: line-break, offset: 7714, content: '', id: KR4e0201_WYG_337-25a03}
   - {type: punctuation, offset: 7719, content: (, id: KR4e0201_krp_337-bkkpn4}
+  - {type: voice, offset: 7719, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 7720, content: /, id: KR4e0201_krp_337-bkkpn5}
   - {type: punctuation, offset: 7720, content: ), id: KR4e0201_krp_337-bkkpn6}
   - {type: 'kr:newline', offset: 7735, content: '
@@ -2319,6 +2321,7 @@ markers:
       ', id: KR4e0201_krp_337-bkkkrnewl515}
   - {type: line-break, offset: 8991, content: '', id: KR4e0201_WYG_337-29b03}
   - {type: punctuation, offset: 9005, content: (, id: KR4e0201_krp_337-bkkpn7}
+  - {type: voice, offset: 9005, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 9006, content: /, id: KR4e0201_krp_337-bkkpn8}
   - {type: punctuation, offset: 9006, content: ), id: KR4e0201_krp_337-bkkpn9}
   - {type: indent, offset: 9006, content: 　, id: KR4e0201_krp_337-bkkind28}
@@ -2531,6 +2534,7 @@ markers:
       ', id: KR4e0201_krp_337-bkkkrnewl561}
   - {type: line-break, offset: 9742, content: '', id: KR4e0201_WYG_337-32a04}
   - {type: punctuation, offset: 9745, content: (, id: KR4e0201_krp_337-bkkpn10}
+  - {type: voice, offset: 9745, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 9746, content: /, id: KR4e0201_krp_337-bkkpn11}
   - {type: punctuation, offset: 9746, content: ), id: KR4e0201_krp_337-bkkpn12}
   - {type: indent, offset: 9746, content: 　, id: KR4e0201_krp_337-bkkind34}
@@ -2681,4 +2685,4 @@ markers:
 
       ', id: KR4e0201_krp_337-bkkkrnewl593}
   back: []
-hash: sha256:2d0a63d5e8f648b4bc9fcdd8b4a2f49060ed1c8fc8e02363fb3abcfdc11784fa
+hash: sha256:52ff5d782e522ebd8111d45b7d92b9694f0965d155be02fd5adeb63864c94642
